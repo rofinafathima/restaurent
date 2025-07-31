@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Restaurant</title>
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: cursive;
+        }
+        body {
+            background: linear-gradient(45deg, #b6b0b2, #b99ca1);
+            color: rgb(242, 109, 109);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+            padding: 0 20px;
+        }
+        
+        h1, h2 {
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 20px;
+            color: #f58a8a;
+            font-weight: bold;
+        }
+
+        /* About Us Section */
+        .about-us-container {
+            max-width: 1200px;
+            background-color: lab(15.37% 0.92 0.33);
+            border-radius: 15px;
+            padding: 40px 60px;
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .about-us-container:hover {
+            transform: scale(1.05);
+        }
+
+        .about-us-container img {
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px hwb(0 31% 64% / 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .about-us-container img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Content and text */
+        .about-us-text {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #b9a8a8;
+            padding-bottom: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            margin-top: 30px;
+            color: #c0babc;
+            border-left: 5px solid #898184;
+            padding-left: 20px;
+            display: inline-block;
+        }
+
+        /* Team Members Section */
+        .team-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .team-member {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            width: 300px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .team-member:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(99, 96, 96, 0.2);
+        }
+
+        .team-member img {
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .team-member img:hover {
+            transform: scale(1.1);
+        }
+
+        .team-member h3 {
+            font-size: 1.5rem;
+            color: #fff;
+            margin: 10px 0;
+            transition: color 0.3s ease;
+        }
+
+        .team-member p {
+            color: #bbb;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .team-member:hover .team-member-info {
+            transform: translateY(0);
+        }
+
+        .team-member-info {
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+            position: relative;
+            top: -40px;
+        }
+
+        /* Hover effects and transitions */
+        .team-member:hover h3, .team-member:hover p {
+            color: #102015;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .team-section {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .about-us-container {
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- About Us Section -->
+    <div class="about-us-container">
+        <img src="C:\Users\soumitha\restaurant image.jpg" alt="Restaurant Image">
+        <h2>Welcome to Delicious Delights</h2>
+        <div class="about-us-text">
+            <p>Our story began in 2000, when we decided to bring together the art of food and the love for gathering people. At delicious delight, we are committed to providing you with an exceptional dining experience. Every dish is made with the finest ingredients and a passion for flavor, blending traditional recipes with modern techniques.</p>
+            <p>Our team of chefs, servers, and staff are dedicated to ensuring that your time with us is memorable. From the moment you step in, we want you to feel like part of our family, and leave with a satisfied heart and stomach.</p>
+        </div>
+        <p class="quote">"Great food is all the sweeter when shared with good friends." - Anonymous</p>
+    </div>
+
+    <!-- Team Members Section -->
+    <section class="team-section">
+        <div class="team-member">
+            <img src= "C:\Users\soumitha\pic2.jpg"alt="Chef John">
+            <div class="team-member-info">
+                <h3>Chef John Doe</h3>
+                <p>Executive Chef</p>
+                <p>With 20+ years of culinary expertise, John creates mouthwatering dishes that push the boundaries of taste and creativity. His passion for food is evident in every plate.</p>
+            </div>
+        </div>
+        <div class="team-member">
+            <img src="C:\Users\soumitha\pic3.jpg" alt="Jane Smith">
+            <div class="team-member-info">
+                <h3>Jane Smith</h3>
+                <p>Restaurant Manager</p>
+                <p>Jane’s expertise in hospitality ensures that every guest is treated with the utmost care and attention, providing a seamless and unforgettable dining experience.</p>
+            </div>
+        </div>
+        <div class="team-member">
+            <img src="C:\Users\soumitha\pic4.jpg" alt="Michael Brown">
+            <div class="team-member-info">
+                <h3>Michael Brown</h3>
+                <p>Head Waiter</p>
+                <p>Michael’s commitment to excellence ensures that service is always prompt and personalized, making every guest feel like family during their visit.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

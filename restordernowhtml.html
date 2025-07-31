@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swiggy Style Food Ordering</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: hwb(0 64% 27%);
+    }
+    header {
+      background-color: hwb(347 42% 26%);
+      color: white;
+      padding: 5px;
+      text-align: center;
+      font-family: cursive;
+      text-decoration: underline;
+      font-size: 25px;
+    }
+    .container {
+      max-width: 700px;
+      margin: 20px auto;
+      background: #ca9e9e;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    .container h1{
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    h2 {
+      color: #333;
+    }
+    .menu-category {
+      margin-top: 30px;
+    }
+   .menu-category h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      
+    }
+    .menu-item img {
+      width: 60px;
+      height: 60px;
+      border-radius: 5px;
+      margin-right: 15px;
+      object-fit: cover;
+    }
+    .menu-info {
+      flex-grow: 1;
+      font-family: fantasy;
+    }
+    .menu-item button {
+      background-color: hwb(25 56% 23%);
+      color: hsl(0, 63%, 52%);
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .menu-item button:hover {
+      background-color: #d3bfb2;
+    }
+    .cart {
+      border-top: 1px solid #ccc;
+      margin-top: 20px;
+      padding-top: 10px;
+    }
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+    .form-field {
+      margin-bottom: 15px;
+    }
+    .total, .confirmation {
+      margin-top: 20px;
+      font-size: 1.1em;
+      font-weight: bold;
+    }
+    .confirmation {
+      color: green;
+    }
+    button.order-btn {
+      margin-top: 10px;
+      width: 100%;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Delicious Delights</h1>
+  </header>
+  <div class="container">
+    <h1><center>Menu</h1></center></h1>
+
+    <div class="menu-category">
+      <h3>Starters</h3>
+      <div class="menu-item"><img src="starter.jpg"><div class="menu-info">Garlic Bread ($4.99)</div><button onclick="addToCart('Garlic Bread', 4.99)">Add</button></div>
+      <div class="menu-item"><img src="tomato.jpeg"><div class="menu-info"> Tomato Soup ($3.99)</div><button onclick="addToCart('Tomato Soup', 3.99)">Add</button></div>
+      <div class="menu-item"><img src="salad.jpg"><div class="menu-info">Caesar Salad ($5.49)</div><button onclick="addToCart('Caesar Salad', 5.49)">Add</button></div>
+      <div class="menu-item"><img src="b.jpeg"><div class="menu-info">Bruschetta ($6.99)</div><button onclick="addToCart('Bruschetta', 6.99)">Add</button></div>
+      <div class="menu-item"><img src="spring roll.jpeg"><div class="menu-info">Spring Rolls ($5.99)</div><button onclick="addToCart('Spring Rolls', 5.99)">Add</button></div>
+    </div>
+    <div class="menu-category">
+      <h3>Main Course</h3>
+      <div class="menu-item"><img src="b.jpeg"><div class="menu-info">Grilled Chicken ($11.99)</div><button onclick="addToCart('Grilled Chicken', 11.99)">Add</button></div>
+      <div class="menu-item"><img src="pastaa.jpeg"><div class="menu-info">Veggie pasta ($9.99)</div><button onclick="addToCart('Veggie pasta', 9.99)">Add</button></div>
+      <div class="menu-item"><img src="bree.jpeg"><div class="menu-info">Beef Steak ($14.99)</div><button onclick="addToCart('Beef Steak', 14.99)">Add</button></div>
+      <div class="menu-item"><img src="fish.jpeg"><div class="menu-info">Fish Tacos ($12.99)</div><button onclick="addToCart('Fish Tacos', 12.99)">Add</button></div>
+      <div class="menu-item"><img src="alfredo.jpeg"><div class="menu-info">Chicken Alfredo ($13.49)</div><button onclick="addToCart('Chicken Alfredo', 13.49)">Add</button></div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Desserts</h3>
+      <div class="menu-item"><img src="cake.jpeg"><div class="menu-info">Chocolate lava cake ($5.99)</div><button onclick="addToCart('Chocolate lava cake', 5.99)">Add</button></div>
+      <div class="menu-item"><img src="ice.jpeg"><div class="menu-info">Ice cream sundae ($4.49)</div><button onclick="addToCart('Ice cream sundae', 4.49)">Add</button></div>
+      <div class="menu-item"><img src="cheesecake.jpeg"><div class="menu-info">Cheese cake ($6.99)</div><button onclick="addToCart('Cheese cake', 6.69)">Add</button></div>
+      <div class="menu-item"><img src="apple.jpeg"><div class="menu-info">Apple pie ($4.99)</div><button onclick="addToCart('Apple pie', 4.99)">Add</button></div>
+      <div class="menu-item"><img src="mousse.jpeg"><div class="menu-info">Chocolate mousse ($5.49)</div><button onclick="addToCart('Chocolate mousse', 5.49)">Add</button></div>
+    </div>
+
+
+
+    <div class="cart">
+      <h2>Your Cart</h2>
+      <div id="cartItems"></div>
+      <div class="total" id="totalAmount"></div>
+    </div>
+
+    <h2>Delivery Details</h2>
+    <form id="orderForm">
+      <div class="form-field">
+        <label>Name:</label><br />
+        <input type="text" name="customerName" required />
+      </div>
+      <div class="form-field">
+        <label>Address:</label><br />
+        <textarea name="address" rows="3" required></textarea>
+      </div>
+      <div class="form-field">
+        <label>Phone Number:</label><br />
+        <input type="tel" name="phone" required />
+      </div>
+      <button class="order-btn" type="button" onclick="placeOrder()">Place Order</button>
+    </form>
+    <div class="confirmation" id="confirmationMessage"></div>
+  </div>
+
+  <script>
+    let cart = {};
+    function addToCart(item, price) {
+      if (cart[item]) {
+        cart[item].quantity += 1;
+      } else {
+        cart[item] = { price: price, quantity: 1 };
+      }
+      renderCart();
+    }
+  
+    function renderCart() {
+      const cartItemsDiv = document.getElementById('cartItems');
+      cartItemsDiv.innerHTML = '';
+      let total = 0;
+      for (let item in cart) {
+        const itemTotal = cart[item].price * cart[item].quantity;
+        total += itemTotal;
+        cartItemsDiv.innerHTML += `<div class="cart-item">${item} x ${cart[item].quantity} - $${itemTotal}</div>`;
+      }
+      document.getElementById('totalAmount').innerText = 'Total: $' + total;
+    }
+  
+    function placeOrder() {
+      const form = document.forms['orderForm'];
+      const name = form['customerName'].value.trim();
+      const address = form['address'].value.trim();
+      const phone = form['phone'].value.trim();
+  
+      if (!name || !address || !phone) {
+        alert('Please fill in all delivery details.');
+        return;
+      }
+  
+      if (Object.keys(cart).length === 0) {
+        alert('Your cart is empty. Add items before placing the order.');
+        return;
+      }
+  
+      const total = Object.values(cart).reduce((sum, item) => sum + item.price * item.quantity, 0);
+  
+      document.getElementById('confirmationMessage').innerText =
+        `Thank you, ${name}! Your order of $${total} has been placed and will be delivered to ${address}.`;
+  
+      cart = {};
+      renderCart();
+      form.reset();
+    }
+  </script>
+  
+</body>
+</html>

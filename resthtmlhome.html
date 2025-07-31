@@ -1,0 +1,94 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    section {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+      background-color: white;
+      margin-top: 20px;
+    }
+    .menu-grid {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .menu-item {
+      background-color: #fafafa;
+      border: 1px solid #ddd;
+      padding: 15px;
+      width: 280px;
+      text-align: center;
+    }
+    .menu-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Our Restaurant</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Home</h2>
+    <p>Welcome to our restaurant where we serve delicious, handcrafted dishes made from fresh, local ingredients. Enjoy a warm atmosphere and great food!</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are a family-run restaurant with a passion for high-quality food and memorable dining experiences. Our chefs bring creativity and love to every dish.</p>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <h2>Our Signature Dishes</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/400x300/?pasta" alt="Pasta">
+        <h3>Truffle Pasta</h3>
+        <p>Homemade pasta with truffle cream sauce</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/400x300/?pizza" alt="Pizza">
+        <h3>Wood-fired Pizza</h3>
+        <p>Classic Margherita with fresh basil & mozzarella</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://source.unsplash.com/400x300/?salad" alt="Salad">
+        <h3>Fresh Garden Salad</h3>
+        <p>Seasonal vegetables with our signature vinaigrette</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

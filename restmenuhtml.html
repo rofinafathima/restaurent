@@ -1,0 +1,365 @@
+
+<html >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delicious Bites - Menu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: hwb(26 78% 11%);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .header {
+      background-color: hwb(23 17% 9%);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .header pre {
+      font-size: 80px;
+      margin-bottom: 10px;
+      text-decoration: underline;
+    }
+
+    .menu {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .menu h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: #e67e22;
+    }
+
+    .menu-category {
+      margin-bottom: 40px;
+    }
+
+    .menu-category h3 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #2c3e50;
+      border-bottom: 2px solid #e67e22;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .menu-item {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      margin: 10px 0;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 10px #eee;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .menu-item img {
+      width: 100px;
+      height: auto;
+      border-radius: 8px;
+      margin-right: 20px;
+      flex-shrink: 0;
+    }
+
+    .menu-item div {
+      flex-grow: 1;
+      min-width: 200px;
+    }
+
+    .menu-item h4 {
+      font-size: 1.3rem;
+      color: #d35400;
+      margin-bottom: 5px;
+    }
+
+    .menu-item span {
+      float: right;
+      color: #27ae60;
+      font-weight: bold;
+    }
+    .extra-info {
+      display: none;
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 10px;
+    }
+
+    .menu-item.active {
+      background-color: #ffe6cc;
+      transform: scale(1.02);
+    }
+
+    .menu-item.active .extra-info {
+      display: block;
+    }
+
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 50px;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 2.2rem;
+      }
+
+      .menu h2 {
+        font-size: 2rem;
+      }
+
+      .menu-category h3 {
+        font-size: 1.7rem;
+      }
+
+      .menu-item {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+      }
+
+      .menu-item img {
+        margin: 0 0 10px 0;
+        width: 100%;
+        max-width: 300px;
+      }
+
+      .menu-item span {
+        float: none;
+        display: block;
+        margin-top: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header h1 {
+        font-size: 1.8rem;
+      }
+
+      .menu h2 {
+        font-size: 1.5rem;
+      }
+
+      .menu-category h3 {
+        font-size: 1.4rem;
+      }
+
+      .menu-item h4 {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <pre style="text-decoration: underline;font-family:cursive;">Delicious Delights</pre>
+    <p>Your favorite food, delivered with love</p>
+  </header>
+
+  <section class="menu">
+    <h2 style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our Menu</h2>
+
+    <!-- Starters Category -->
+    <div class="menu-category">
+      <h3>Starters</h3>
+      <div class="menu-item">
+        <img src="starter.jpg" alt="Garlic Bread">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Garlic Bread</h4>
+          <p style="font-family: fantasy;">Freshly baked bread with garlic and butter</p>
+          <span>$4.99</span>
+          <div class="extra-info">Topped with parmesan and served with marinara sauce.</div>
+      
+
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="tomato.jpeg" alt="Tomato Soup">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Tomato Soup</h4>
+          <p style="font-family: fantasy;">Creamy tomato soup served with croutons</p>
+          <span>$3.99</span>
+          <div class="extra-info">Made from fresh tomatoes and basil.</div>
+        </div>
+
+      </div>
+      <div class="menu-item">
+        <img src="salad.jpg" alt="Caesar Salad">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Caesar Salad</h4>
+          <p style="font-family: fantasy;">Crisp lettuce with Caesar dressing and croutons</p>
+          <span>$5.49</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="b.jpeg" alt="Bruschetta">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Bruschetta</h4>
+          <p style="font-family: fantasy;">Grilled bread with tomatoes, garlic, and basil</p>
+          <div class="extra-info">Served chilled with a creamy dressing drizzle and a parmesan finish.</div>
+
+          <span>$6.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="spring roll.jpeg" alt="Spring Rolls">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Spring Rolls</h4>
+          <p style="font-family: fantasy;">Vegetable spring rolls served with dipping sauce</p>
+          <div class="extra-info">Served hot with sweet chili sauce.</div>
+
+          <span>$5.99</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Course Category -->
+    <div class="menu-category">
+      <h3>Main Course</h3>
+      <div class="menu-item">
+        <img src="b.jpeg" alt="Grilled Chicken">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Grilled Chicken</h4>
+          <p style="font-family: fantasy;">Served with roasted vegetables and herbs</p>
+          <div class="extra-info">Juicy, char-grilled, and plated with roasted veggies on the side.</div>
+          <span>$11.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="pastaa.jpeg" alt="Veggie Pasta">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Veggie Pasta</h4>
+          <p style="font-family: fantasy;">Fresh vegetables tossed in creamy Alfredo sauce</p>
+          <div class="extra-info">Plated with colorful veggies, swirled in rich Alfredo goodness.</div>
+
+          <span>$9.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src= "bree.jpeg" alt="Beef Steak">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Beef Steak</h4>
+          <p style="font-family: fantasy;">Juicy steak served with mashed potatoes</p>
+          <div class="extra-info">Served sizzling hot, with a perfect sear and a side of roasted potatoes.</div>
+
+          <span>$14.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="fish.jpeg" alt="Fish Tacos">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Fish Tacos</h4>
+          <p style="font-family: fantasy;">Grilled fish with slaw and spicy sauce</p>
+          <div class="extra-info">Presented in warm tortillas, topped with slaw and a drizzle of spicy sauce.</div>
+          <span>$12.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src= "alfredo.jpeg"alt="Chicken Alfredo">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Chicken Alfredo</h4>
+          <p style="font-family: fantasy;">Chicken served with fettuccine in Alfredo sauce</p>
+          <div class="extra-info">Served creamy and rich, with tender chicken nestled in a bed of fettuccine.</div>
+          <span>$13.49</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desserts Category -->
+    <div class="menu-category">
+      <h3>Desserts</h3>
+      <div class="menu-item">
+        <img src="cake.jpeg" alt="Chocolate Lava Cake">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Chocolate Lava Cake</h4>
+          <p style="font-family: fantasy;">Warm chocolate cake with a gooey center</p>
+          <div class="extra-info">Served warm, with a gooey chocolate center that oozes with every spoonful.</div>
+
+          <span>$5.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src= "ice.jpeg"alt="Ice Cream Sundae">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Ice Cream Sundae</h4>
+          <p style="font-family: fantasy;">Vanilla ice cream topped with chocolate syrup and nuts</p>
+          <div class="extra-info">Served cold and sweet, topped with a swirl of syrup and a cherry to finish.</div>
+
+          <span>$4.49</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src= "cheesecake.jpeg"alt="Cheesecake">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Cheesecake</h4>
+          <p style="font-family: fantasy;">Classic cheesecake with a buttery graham crust</p>
+          <div class="extra-info">Served chilled, with a smooth, creamy filling atop a buttery graham cracker crust.</div>
+
+          <span>$6.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src= "apple.jpeg"alt="Apple Pie">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Apple Pie</h4>
+          <p style="font-family: fantasy;">Homemade apple pie served with whipped cream</p>
+          <div class="extra-info">Plated fresh from the oven, with sweet, spiced apples nestled in a flaky crust.</div>
+
+          
+          <span>$4.99</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src= "mousse.jpeg"alt="Chocolate Mousse">
+        <div>
+          <h4 style="font-family: 'Courier New', Courier, monospace;">Chocolate Mousse</h4>
+          <p style="font-family: fantasy;">Rich chocolate mousse topped with whipped cream</p>
+          <div class="extra-info">Served in a delicate cup, with a silky smooth texture and a rich chocolate finish.</div>
+
+          <span>$5.49</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Delicious Delights. All rights reserved.</p>
+  </footer>
+  <script>
+    const menuItems = document.querySelectorAll('.menu-item');
+
+    menuItems.forEach(item => {
+      item.addEventListener('click', () => {
+        // Close all other items
+        menuItems.forEach(el => {
+          if (el !== item) el.classList.remove('active');
+        });
+
+        // Toggle current item
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
